@@ -1,0 +1,99 @@
+[0.009s] Invoking command in '/home/andre/ydlidar_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/andre/ydlidar_ws/src/ydlidar_ros2_driver -DCMAKE_INSTALL_PREFIX=/home/andre/ydlidar_ws/install/ydlidar_ros2_driver
+[0.059s] -- The C compiler identification is GNU 13.3.0
+[0.112s] -- The CXX compiler identification is GNU 13.3.0
+[0.124s] -- Detecting C compiler ABI info
+[0.195s] -- Detecting C compiler ABI info - done
+[0.206s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.207s] -- Detecting C compile features
+[0.208s] -- Detecting C compile features - done
+[0.215s] -- Detecting CXX compiler ABI info
+[0.297s] -- Detecting CXX compiler ABI info - done
+[0.305s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.305s] -- Detecting CXX compile features
+[0.306s] -- Detecting CXX compile features - done
+[0.312s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.429s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.546s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.587s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.600s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.617s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.635s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.716s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.719s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.787s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.803s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.823s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.903s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.970s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[1.002s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[1.021s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.086s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.087s] -- Found Threads: TRUE  
+[1.094s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.212s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.215s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.215s] -- Configured cppcheck include dirs: /home/andre/ydlidar_ws/src/ydlidar_ros2_driver/include;/home/andre/ydlidar_ws/src/ydlidar_ros2_driver/src;/home/andre/ydlidar_ws/src/ydlidar_ros2_driver/../YDLidar-SDK/src;/home/andre/ydlidar_ws/src/ydlidar_ros2_driver/../YDLidar-SDK/core/common
+[1.215s] -- Configured cppcheck exclude dirs and/or files: 
+[1.218s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.218s] -- Configured cpplint exclude dirs and/or files: 
+[1.219s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.219s] -- Configured 'flake8' exclude dirs and/or files: 
+[1.220s] -- Added test 'lint_cmake' to check CMake code style
+[1.221s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.223s] -- Added test 'uncrustify' to check C / C++ code style
+[1.223s] -- Configured uncrustify additional arguments: 
+[1.224s] -- Added test 'xmllint' to check XML markup files
+[1.225s] -- Configuring done (1.2s)
+[1.238s] -- Generating done (0.0s)
+[1.242s] -- Build files have been written to: /home/andre/ydlidar_ws/build/ydlidar_ros2_driver
+[1.251s] Invoked command in '/home/andre/ydlidar_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/andre/ydlidar_ws/src/ydlidar_ros2_driver -DCMAKE_INSTALL_PREFIX=/home/andre/ydlidar_ws/install/ydlidar_ros2_driver
+[1.252s] Invoking command in '/home/andre/ydlidar_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/andre/ydlidar_ws/build/ydlidar_ros2_driver -- -j8 -l8
+[1.289s] [ 50%] [32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_client.dir/src/ydlidar_ros2_driver_client.cpp.o[0m
+[1.289s] [ 50%] [32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_node.dir/src/ydlidar_ros2_driver_node.cpp.o[0m
+[7.440s] [ 75%] [32m[1mLinking CXX executable ydlidar_ros2_driver_node[0m
+[7.759s] [ 75%] Built target ydlidar_ros2_driver_node
+[9.525s] [100%] [32m[1mLinking CXX executable ydlidar_ros2_driver_client[0m
+[9.778s] [100%] Built target ydlidar_ros2_driver_client
+[9.787s] Invoked command in '/home/andre/ydlidar_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/andre/ydlidar_ws/build/ydlidar_ros2_driver -- -j8 -l8
+[9.795s] Invoking command in '/home/andre/ydlidar_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/andre/ydlidar_ws/build/ydlidar_ros2_driver
+[9.800s] -- Install configuration: ""
+[9.801s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node
+[9.802s] -- Set non-toolchain portion of runtime path of "/home/andre/ydlidar_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node" to ""
+[9.803s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client
+[9.806s] -- Set non-toolchain portion of runtime path of "/home/andre/ydlidar_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client" to ""
+[9.806s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch
+[9.806s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py
+[9.806s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py
+[9.806s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py
+[9.806s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params
+[9.806s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X2.yaml
+[9.806s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G1.yaml
+[9.806s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4-Pro.yaml
+[9.806s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G6.yaml
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TEA.yaml
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TminiPro.yaml
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4.yaml
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS2.yaml
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TG.yaml
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G2.yaml
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz
+[9.807s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver
+[9.807s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver
+[9.807s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh
+[9.808s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv
+[9.808s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh
+[9.808s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv
+[9.808s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash
+[9.808s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh
+[9.808s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh
+[9.808s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv
+[9.808s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv
+[9.808s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver
+[9.808s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake
+[9.808s] -- Installing: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake
+[9.808s] -- Up-to-date: /home/andre/ydlidar_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml
+[9.809s] Invoked command in '/home/andre/ydlidar_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/andre/ydlidar_ws/build/ydlidar_ros2_driver
